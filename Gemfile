@@ -16,7 +16,7 @@ gem 'stimulus-rails'
 gem 'webauthn', '~> 3.5'
 
 group :development, :deploy do
-  gem "kamal", '~> 2.12'
+  gem "kamal", '~> 2.13'
 end
 
 group :development, :test do
